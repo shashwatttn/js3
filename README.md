@@ -37,7 +37,7 @@ Review the individual files for detailed implementations and explanations of eac
 To clone this repository, use the following command:
 
 ```bash
-git clone github.com/shashwat-singh/js3.git
+git clone github.com/shashwatttn/js3.git
 ```
 
 ## Contributing
