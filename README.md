@@ -20,6 +20,8 @@ node <filename>.js
 
 ## Questions Overview
 
+PPT Link: [JavaScript Assignment 3 PPT](https://docs.google.com/presentation/d/1X5YJ3Yk2bXo3vX9JH5G7Z8K9L6M7N8O9P0Q1R2S3T4U/edit?usp=sharing)
+
 1. Create a `Developer` class with properties and methods to get developer details.
 2. Implement inheritance with a `FrontendDeveloper` class extending `Developer`.
 3. Explain the difference between `bind` and `call` with examples.
